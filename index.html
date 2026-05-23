@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi Rest De Confianza — Cocina de autor con producto local. Reserva tu mesa y descubre sabores que cuentan historias.">
+  <title>Mi Rest De Confianza | Restaurante</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="nav__logo">Mi Rest <span>De Confianza</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#inicio" class="nav__link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+        <li><a href="#recomendados" class="nav__link">Recomendados</a></li>
+        <li><a href="#carta" class="nav__link">Carta</a></li>
+        <li><a href="#galeria" class="nav__link">Galería</a></li>
+        <li><a href="#reservas" class="nav__link nav__link--cta">Reservar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80"
+          alt="Entrada acogedora de Mi Rest De Confianza"
+          class="hero__image"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal">Cocina de autor · Producto de proximidad</p>
+        <h1 class="hero__title reveal">Mi Rest<br><em>De Confianza</em></h1>
+        <p class="hero__subtitle reveal">Donde cada plato es una promesa cumplida y cada visita se siente como volver a casa.</p>
+        <div class="hero__actions reveal">
+          <a href="#reservas" class="btn btn--primary">Reservar mesa</a>
+          <a href="#carta" class="btn btn--ghost">Ver carta</a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Descubre</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="nosotros">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <span class="section__tag">Nuestra historia</span>
+          <h2 class="section__title">Un rincón donde la cocina<br>habla con el corazón</h2>
+          <p class="about__lead">Desde 2018, Mi Rest De Confianza reúne lo mejor del mercado local en platos honestos, generosos y llenos de carácter.</p>
+          <p>Nuestro chef, formado en cocinas de Madrid y Lisboa, reinterpreta recetas de siempre con técnicas actuales. Trabajamos con productores de la zona, temporadas marcadas y un equipo que cuida cada detalle — desde la panadería de la casa hasta el vino de la carta.</p>
+          <ul class="about__features">
+            <li>
+              <strong>Producto local</strong>
+              <span>80% de ingredientes de productores a menos de 50 km</span>
+            </li>
+            <li>
+              <strong>Carta de temporada</strong>
+              <span>Menú que cambia cada mes según el mercado</span>
+            </li>
+            <li>
+              <strong>Ambiente íntimo</strong>
+              <span>42 plazas en un espacio cálido y acogedor</span>
+            </li>
+          </ul>
+        </div>
+        <div class="about__visual reveal">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+            alt="Interior del restaurante con mesas elegantes"
+            class="about__image about__image--main"
+          >
+          <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80"
+            alt="Chef preparando un plato"
+            class="about__image about__image--secondary"
+          >
+          <div class="about__badge">
+            <span class="about__badge-number">8</span>
+            <span class="about__badge-text">años<br>de confianza</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommended -->
+    <section class="featured section section--dark" id="recomendados">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag section__tag--light">Platos estrella</span>
+          <h2 class="section__title section__title--light">Lo que no te puedes perder</h2>
+          <p class="section__desc section__desc--light">Selección del chef — los favoritos de quienes nos eligen una y otra vez.</p>
+        </div>
+        <div class="featured__grid">
+          <article class="dish-card reveal">
+            <div class="dish-card__image">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Solomillo con reducción de vino tinto">
+              <span class="dish-card__badge">Chef's choice</span>
+            </div>
+            <div class="dish-card__body">
+              <h3>Solomillo de ternera</h3>
+              <p>Reducción de vino tinto, patata confitada y verduras de la huerta.</p>
+              <div class="dish-card__footer">
+                <span class="dish-card__price">24,50 €</span>
+                <span class="dish-card__tag">Sin gluten</span>
+              </div>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <div class="dish-card__image">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Pizza artesanal con burrata">
+              <span class="dish-card__badge">Más pedido</span>
+            </div>
+            <div class="dish-card__body">
+              <h3>Pizza burrata &amp; albahaca</h3>
+              <p>Masa madre 48h, tomate San Marzano, burrata fresca y aceite de oliva virgen extra.</p>
+              <div class="dish-card__footer">
+                <span class="dish-card__price">16,90 €</span>
+                <span class="dish-card__tag">Vegetariano</span>
+              </div>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <div class="dish-card__image">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Ensalada mediterránea de temporada">
+              <span class="dish-card__badge">Temporada</span>
+            </div>
+            <div class="dish-card__body">
+              <h3>Bowl mediterráneo</h3>
+              <p>Quinoa, aguacate, tomate cherry, pepino, feta y vinagreta de limón y hierbas.</p>
+              <div class="dish-card__footer">
+                <span class="dish-card__price">14,50 €</span>
+                <span class="dish-card__tag">Vegano</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu section" id="carta">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Nuestra carta</span>
+          <h2 class="section__title">Menú de temporada</h2>
+          <p class="section__desc">Precios con IVA incluido. Consulta alergenos con nuestro equipo.</p>
+        </div>
+        <div class="menu__tabs reveal" role="tablist">
+          <button class="menu__tab active" data-tab="entrantes" role="tab" aria-selected="true">Entrantes</button>
+          <button class="menu__tab" data-tab="principales" role="tab" aria-selected="false">Principales</button>
+          <button class="menu__tab" data-tab="postres" role="tab" aria-selected="false">Postres</button>
+          <button class="menu__tab" data-tab="bebidas" role="tab" aria-selected="false">Bebidas</button>
+        </div>
+        <div class="menu__panels">
+          <div class="menu__panel active" id="entrantes" role="tabpanel">
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Croquetas de jamón ibérico</h3>
+                <p>Cremosas, crujientes por fuera. Receta de la abuela.</p>
+              </div>
+              <span class="menu__item-price">9,50 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Tosta de boletus y huevo poché</h3>
+                <p>Pan de masa madre, setas salteadas y yema líquida.</p>
+              </div>
+              <span class="menu__item-price">11,90 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Gazpacho andaluz</h3>
+                <p>Tomate, pepino, pimiento. Acompañado de picatostes caseros.</p>
+              </div>
+              <span class="menu__item-price">8,50 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Tabla de quesos artesanos</h3>
+                <p>Selección de tres quesos nacionales con mermelada de higo.</p>
+              </div>
+              <span class="menu__item-price">15,90 €</span>
+            </div>
+          </div>
+          <div class="menu__panel" id="principales" role="tabpanel">
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Lubina a la plancha</h3>
+                <p>Verduras asadas, emulsión de ajo confitado y limón.</p>
+              </div>
+              <span class="menu__item-price">22,90 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Risotto de setas</h3>
+                <p>Arroz arborio, parmesano 24 meses y trufa negra.</p>
+              </div>
+              <span class="menu__item-price">18,50 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Carrillera ibérica</h3>
+                <p>Confitada 12 horas, puré de boniato y reducción de Oporto.</p>
+              </div>
+              <span class="menu__item-price">21,90 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Tagliatelle al pesto</h3>
+                <p>Pasta fresca, albahaca, piñones tostados y parmesano.</p>
+              </div>
+              <span class="menu__item-price">15,90 €</span>
+            </div>
+          </div>
+          <div class="menu__panel" id="postres" role="tabpanel">
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Tarta de queso horneada</h3>
+                <p>Estilo vasco, coulis de frutos rojos.</p>
+              </div>
+              <span class="menu__item-price">7,50 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Coulant de chocolate</h3>
+                <p>70% cacao, helado de vainilla bourbon.</p>
+              </div>
+              <span class="menu__item-price">8,90 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Crema catalana</h3>
+                <p>Receta tradicional con azúcar caramelizado al momento.</p>
+              </div>
+              <span class="menu__item-price">6,90 €</span>
+            </div>
+          </div>
+          <div class="menu__panel" id="bebidas" role="tabpanel">
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Vino tinto — Rioja Crianza</h3>
+                <p>Copa / Botella</p>
+              </div>
+              <span class="menu__item-price">4,50 € / 22 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Vino blanco — Albariño</h3>
+                <p>Copa / Botella</p>
+              </div>
+              <span class="menu__item-price">5,00 € / 24 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Cerveza artesanal IPA</h3>
+                <p>33 cl — elaboración local</p>
+              </div>
+              <span class="menu__item-price">4,90 €</span>
+            </div>
+            <div class="menu__item reveal">
+              <div class="menu__item-info">
+                <h3>Agua, refrescos y cafés</h3>
+                <p>Consultar carta completa en mesa</p>
+              </div>
+              <span class="menu__item-price">desde 2 €</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu__note reveal">
+          <p>Menú del día (lun–vie): <strong>14,90 €</strong> — primer plato, segundo, postre o café, pan y bebida.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery section section--warm" id="galeria">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Ambiente</span>
+          <h2 class="section__title">Momentos en la mesa</h2>
+        </div>
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--large reveal">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900&q=80" alt="Plato servido con presentación elegante">
+          </div>
+          <div class="gallery__item reveal">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80" alt="Barra del restaurante">
+          </div>
+          <div class="gallery__item reveal">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Comida fresca y colorida">
+          </div>
+          <div class="gallery__item reveal">
+            <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Copas de vino en la mesa">
+          </div>
+          <div class="gallery__item reveal">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80" alt="Postre artesanal">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Opiniones</span>
+          <h2 class="section__title">Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="testimonials__grid">
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <p>"El sitio perfecto para una cena especial. El solomillo es espectacular y el trato, impecable."</p>
+            <footer>
+              <strong>María G.</strong>
+              <span>Google Reviews</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <p>"Ambiente acogedor, carta variada y precios justos. Volvemos cada mes con amigos."</p>
+            <footer>
+              <strong>Carlos R.</strong>
+              <span>TripAdvisor</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <p>"La pizza de burrata es de las mejores que he probado. Producto de calidad y presentación cuidada."</p>
+            <footer>
+              <strong>Laura M.</strong>
+              <span>Google Reviews</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservations -->
+    <section class="reservations section section--dark" id="reservas">
+      <div class="container reservations__grid">
+        <div class="reservations__info reveal">
+          <span class="section__tag section__tag--light">Reservas</span>
+          <h2 class="section__title section__title--light">Te esperamos<br>en la mesa</h2>
+          <p class="section__desc section__desc--light">Reserva con antelación los fines de semana. Grupos de más de 8 personas, consúltanos.</p>
+          <div class="reservations__contact">
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Dirección</strong>
+                <p>Calle Mayor 24, 28013 Madrid</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Teléfono</strong>
+                <p><a href="tel:+34912345678">+34 912 345 678</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <strong>Horario</strong>
+                <p>Mar–Dom: 13:00–16:00 · 20:00–23:30<br>Lunes: cerrado</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:reservas@mirestdeconfianza.es">reservas@mirestdeconfianza.es</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="reservations__form reveal" id="reservationForm">
+          <h3>Solicitar reserva</h3>
+          <div class="form__group">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" required placeholder="Tu nombre">
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="phone">Teléfono</label>
+              <input type="tel" id="phone" name="phone" required placeholder="600 000 000">
+            </div>
+            <div class="form__group">
+              <label for="guests">Comensales</label>
+              <select id="guests" name="guests" required>
+                <option value="">Seleccionar</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5">5 personas</option>
+                <option value="6">6 personas</option>
+                <option value="7+">7 o más</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="date">Fecha</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form__group">
+              <label for="time">Hora</label>
+              <select id="time" name="time" required>
+                <option value="">Seleccionar</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="14:00">14:00</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+                <option value="22:00">22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="notes">Notas (opcional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Alergias, celebración especial..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar solicitud</button>
+          <p class="form__success" id="formSuccess" hidden>¡Gracias! Te contactaremos pronto para confirmar tu reserva.</p>
+        </form>
+      </div>
+      <div class="reservations__map container reveal">
+        <iframe
+          title="Ubicación de Mi Rest De Confianza"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.4123456789!2d-3.7037902!3d40.4167754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI1JzAwLjQiTiAzwrA0MicxMy42Ilc!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
+          width="100%"
+          height="320"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo">Mi Rest <span>De Confianza</span></a>
+        <p>Cocina honesta, trato cercano.<br>© 2026 Mi Rest De Confianza</p>
+      </div>
+      <div class="footer__links">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+          <li><a href="#galeria">Galería</a></li>
+        </ul>
+      </div>
+      <div class="footer__social">
+        <h4>Síguenos</h4>
+        <div class="footer__social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
